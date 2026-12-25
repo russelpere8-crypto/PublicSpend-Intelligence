@@ -1,0 +1,15 @@
+﻿version: 2
+
+models:
+  - name: stg_public_contracts
+    description: "Couche staging nettoyée des marchés publics DECP."
+    columns:
+      - name: id
+        description: "Identifiant du marché public."
+        data_tests:
+          - not_null
+
+      - name: montant
+        description: "Montant initial du marché."
+        data_tests:
+          - not_null

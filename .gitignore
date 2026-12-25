@@ -1,0 +1,52 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Environment
+.env
+
+# Data
+data/raw/*
+data/processed/*
+data/warehouse/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/warehouse/.gitkeep
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Secrets et configurations locales
+.env
+.env.*
+!.env.example
+dbt/profiles.yml
+
+# Environnements Python
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+
+# Fichiers locaux et temporaires
+.idea/
+logs/
+*.log
+
+# Données locales
+data/
+
+dbt/.user.yml

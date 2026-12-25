@@ -1,0 +1,18 @@
+﻿version: 2
+
+sources:
+  - name: public_spend
+    description: "Données brutes des marchés publics français (DECP)."
+    schema: public
+    tables:
+      - name: stg_decp
+        description: "Table brute contenant les marchés, modifications et actes de sous-traitance."
+        columns:
+          - name: id
+            description: "Identifiant du marché public."
+          - name: montant
+            description: "Montant initial du marché."
+          - name: datenotification
+            description: "Date de notification du marché."
+          - name: datepublicationdonnees
+            description: "Date de publication des données."

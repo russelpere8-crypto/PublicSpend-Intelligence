@@ -1,0 +1,22 @@
+
+services:
+  postgres:
+    image: postgres:17
+    container_name: publicspend-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: publicspend
+      POSTGRES_USER: publicspend
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    ports:
+      - "5436:5432"
+    volumes:
+      - publicspend_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U publicspend -d publicspend"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  publicspend_data:
