@@ -10,6 +10,24 @@ Chaque année, les administrations publiques attribuent des marchés représenta
 
 L'ambition : aller au-delà du simple reporting pour construire un véritable outil d'aide à l'analyse et à la compréhension de la commande publique.
 
+
+## Executive Overview
+
+https://github.com/user-attachments/assets/215e22d6-f897-4d3c-b4f0-f0edb4aea762
+
+
+## Market Analysis
+
+
+https://github.com/user-attachments/assets/e4230a38-eace-46bc-9195-54c98d5fc817
+
+
+## Supplier Intelligence
+
+
+https://github.com/user-attachments/assets/c6e08023-bd76-4e42-b6d9-8a0fd03fd82c
+
+
 ## Objectifs du projet
 
 - Centraliser et structurer les données des marchés publics.
