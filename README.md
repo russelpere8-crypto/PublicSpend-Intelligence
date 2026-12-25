@@ -13,20 +13,15 @@ L'ambition : aller au-delà du simple reporting pour construire un véritable ou
 
 ## Executive Overview
 
-https://github.com/user-attachments/assets/215e22d6-f897-4d3c-b4f0-f0edb4aea762
-
+https://github.com/user-attachments/assets/c6e08023-bd76-4e42-b6d9-8a0fd03fd82c
 
 ## Market Analysis
 
-
 https://github.com/user-attachments/assets/e4230a38-eace-46bc-9195-54c98d5fc817
-
 
 ## Supplier Intelligence
 
-
-https://github.com/user-attachments/assets/c6e08023-bd76-4e42-b6d9-8a0fd03fd82c
-
+https://github.com/user-attachments/assets/215e22d6-f897-4d3c-b4f0-f0edb4aea762
 
 ## Objectifs du projet
 
