@@ -10,15 +10,20 @@ Chaque année, les administrations publiques attribuent des marchés représenta
 
 L'ambition : aller au-delà du simple reporting pour construire un véritable outil d'aide à l'analyse et à la compréhension de la commande publique.
 
-## 📂1. DECP 2022 – Marchés publics valides (source principale) : https://data.economie.gouv.fr/explore/dataset/decp-2022-marches-valides/ 
+### 📂1. DECP 2022 – Marchés publics valides (source principale)
+https://data.economie.gouv.fr/explore/dataset/decp-2022-marches-valides/ 
 
-## 📂2. API officielle DECP – Données des marchés publics : https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records
+### 📂2. API officielle DECP – Données des marchés publics 
+https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records
 
-## 📂3. Métadonnées et structure du jeu de données DECP : https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides
+### 📂3. Métadonnées et structure du jeu de données DECP 
+https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides
 
-## 📂4. DECP 2022 – Marchés exclus / invalides (jeu complémentaire, non utilisé dans notre ingestion) : https://data.economie.gouv.fr/explore/assets/decp-2022-marches-exclus/
+### 📂4. DECP 2022 – Marchés exclus / invalides (jeu complémentaire, non utilisé dans notre ingestion) 
+https://data.economie.gouv.fr/explore/assets/decp-2022-marches-exclus/
 
-## 📂5. DECP 2022 – Concessions valides (jeu distinct, non utilisé dans notre projet) : https://data.economie.gouv.fr/explore/assets/decp-2022-concessions-valides/
+### 📂5. DECP 2022 – Concessions valides (jeu distinct, non utilisé dans notre projet) 
+https://data.economie.gouv.fr/explore/assets/decp-2022-concessions-valides/
 
 ## Executive Overview
 
