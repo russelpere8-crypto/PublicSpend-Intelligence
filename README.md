@@ -35,7 +35,7 @@ https://github.com/user-attachments/assets/e4230a38-eace-46bc-9195-54c98d5fc817
 
 ## Supplier Intelligence
 
-https://github.com/user-attachments/assets/215e22d6-f897-4d3c-b4f0-f0edb4aea762
+Uploading 20261227_14_12_31_909.mp4…
 
 ## Objectifs du projet
 
