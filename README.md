@@ -36,10 +36,18 @@ https://github.com/user-attachments/assets/e4230a38-eace-46bc-9195-54c98d5fc817
 ## Supplier Intelligence
 
 
+
+
 https://github.com/user-attachments/assets/a421d34e-baa5-4c26-a9e3-f6a32921e6a5
 
 
+
+
+
 https://github.com/user-attachments/assets/b794b006-fb75-474d-be9b-c30a94442eca
+
+
+
 
 ## Objectifs du projet
 
