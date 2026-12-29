@@ -27,23 +27,20 @@ https://data.economie.gouv.fr/explore/assets/decp-2022-concessions-valides/
 
 ## Executive Overview
 
-https://github.com/user-attachments/assets/c6e08023-bd76-4e42-b6d9-8a0fd03fd82c
+
+https://github.com/user-attachments/assets/a6e62359-2f41-440d-a158-af4acbb6638d
+
 
 ## Market Analysis
 
-https://github.com/user-attachments/assets/e4230a38-eace-46bc-9195-54c98d5fc817
+
+https://github.com/user-attachments/assets/0cd627bc-f167-4fc6-b9fc-fdf4c98f8219
+
+
 
 ## Supplier Intelligence
 
-
-
-
-
 https://github.com/user-attachments/assets/9791815a-592d-4101-9966-8433c12e0a1a
-
-
-
-
 
 ## Objectifs du projet
 
