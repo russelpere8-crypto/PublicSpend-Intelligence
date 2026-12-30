@@ -10,20 +10,21 @@ Chaque année, les administrations publiques attribuent des marchés représenta
 
 L'ambition : aller au-delà du simple reporting pour construire un véritable outil d'aide à l'analyse et à la compréhension de la commande publique.
 
-### 📂1. DECP 2022 – Marchés publics valides (source principale)
-https://data.economie.gouv.fr/explore/dataset/decp-2022-marches-valides/ 
+## 📊 PublicSpend Intelligence
 
-### 📂2. API officielle DECP – Données des marchés publics 
-https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records
+Plateforme d'analyse de la commande publique française permettant d'explorer les dépenses publiques, les acheteurs, les fournisseurs et les catégories de marchés (CPV).
 
-### 📂3. Métadonnées et structure du jeu de données DECP 
-https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides
+**Source des données**
 
-### 📂4. DECP 2022 – Marchés exclus / invalides (jeu complémentaire, non utilisé dans notre ingestion) 
-https://data.economie.gouv.fr/explore/assets/decp-2022-marches-exclus/
+Le projet s'appuie sur les **Données essentielles de la commande publique (DECP)**, qui regroupent les informations publiées sur les marchés publics français.
 
-### 📂5. DECP 2022 – Concessions valides (jeu distinct, non utilisé dans notre projet) 
-https://data.economie.gouv.fr/explore/assets/decp-2022-concessions-valides/
+| Jeu de données / ressource | Accès |
+|---|---|
+| API DECP – Données essentielles de la commande publique | [data.gouv.fr – API DECP](https://www.data.gouv.fr/datasets/api-decp) |
+| DECP – Marchés publics consolidés | [data.gouv.fr – DECP consolidées](https://www.data.gouv.fr/datasets/donnees-essentielles-de-la-commande-publique-decp-arrete-du-22-12-2022-marches) |
+| DECP – Données consolidées au format tabulaire | [Téléchargement CSV / Parquet](https://www.data.gouv.fr/datasets/donnees-essentielles-de-la-commande-publique-consolidees-format-tabulaire) |
+| Portail officiel des données économiques | [data.economie.gouv.fr – DECP](https://data.economie.gouv.fr/pages/donnees-essentielles-de-la-commande-publique/) |
+
 
 ## Executive Overview
 
